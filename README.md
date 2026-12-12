@@ -1,16 +1,83 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="KrLito7 — AI Workflow & Developer Tools Builder" src="assets/banner-dark.svg" width="100%">
+  </picture>
+</p>
 
-<!--
-**KrLito7/KrLito7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>把 AI 从聊天框推进真实工作流：自己搭环境、自己写工具、自己做实跑验收。</b><br>
+  <sub>Building local-first AI developer tools, deterministic data pipelines, and practical automation.</sub>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://krlito7.github.io/resume/"><b>个人简历 / Resume</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KrLito7/memloom"><b>memloom (v0.1.4)</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KrLito7/resume"><b>resume-site</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KrLito7?tab=repositories"><b>All Repositories</b></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 关于我 / About
+
+- **在读背景**：宁波大学 2026 级本科生（主修化学），专注 **AI 应用开发、Python 工具链与 Web 全栈工程**，走工程作品驱动的实习与就业路线。
+- **在做什么**：围绕每天真实遇到的效率痛点做可复用工具——把多来源 AI 编程会话织成可检索知识图谱，搭建自动化测试与发布门禁，探索浏览器/桌面自动化与代码驱动渲染管线。
+- **工程原则**：**可复现大于玄学** —— 能用纯标准库和确定性规则跑通的，不强行上重型依赖；上线前先过测试、实跑与边界检查，不把未验证的结论写进文档。
+
+---
+
+### 代表项目 / Featured Work
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <h4><a href="https://github.com/KrLito7/memloom">memloom（织忆）</a> · <code>v0.1.4</code></h4>
+      <p><b>把本地 AI 编程会话档案织成可导航的 Obsidian 记忆库。</b></p>
+      <ul>
+        <li>支持 <code>DSH</code> / <code>Claude Code</code> / <code>Codex (beta)</code> / <code>Google Antigravity</code> 四类本地会话档案解析，按工作目录与共享文件并查集自动聚类项目。</li>
+        <li><b>零第三方运行时依赖</b>（纯 Python 3.9+ 标准库）· <b>无需 LLM</b> 的确定性规则抽取，二次构建增量命中、逐字节幂等。</li>
+        <li><b>79 项单元测试</b>（<code>unittest</code>）+ 7 道发布前自检闸门 + GitHub Actions 多系统/多版本 CI。</li>
+      </ul>
+    </td>
+    <td width="48%" valign="top">
+      <h4><a href="https://github.com/KrLito7/resume">resume-site</a> · <a href="https://krlito7.github.io/resume/">Live Demo</a></h4>
+      <p><b>零构建、数据驱动的个人简历站点与 A4 打印排版方案。</b></p>
+      <ul>
+        <li>纯原生 HTML / CSS / JS，无外部请求与构建依赖，所有内容与板块顺序由单一数据配置驱动。</li>
+        <li>自适应深/浅双主题与移动端断点，内置 <code>@page</code> 精确 A4 分页样式。</li>
+        <li>使用无头 Chromium（<code>CDP</code>）自动截图、校验视口溢出并导出验证 3 页打印 PDF。</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>更多本地工程实践 / Other Engineering Practice（自动化与渲染管线，持续整理开源中）</b></summary>
+
+- **桌面消息转发与诊断工具（<code>wechat-forwarder</code>）**：Python 桌面端 GUI + 消息清洗转发 + `doctor` / `selftest` 自检脚本，解决真实编码与发送链路校验。
+- **代码驱动短视频渲染管线（<code>engine/vk</code>）**：基于 Canvas / Node.js / PIL / `ffmpeg` 逐帧渲染科普视频，结合 `ffprobe` 与视觉指标做自动成片诊断。
+- **协议与浏览器自动化工具链**：`qq-bridge`（OneBot + MCP 接入）与基于无头 Chrome / CDP 的只读巡检、回读核实工作流。
+
+</details>
+
+---
+
+### 技术栈与下一步 / Tech Stack & Roadmap
+
+| 维度 | 当前主力与在用工具 | 下一步进阶（2027 实习冲刺） |
+|---|---|---|
+| **编程语言** | `Python` · `C` · `JavaScript / Node.js` · `HTML / CSS` · `PowerShell` | 深化 Python 工程与算法（`C` / `Python` 刷题） |
+| **AI 与自动化** | 多 Agent 工具链（`Claude Code` / `Codex` / `Antigravity` / `DSH`）· `MCP` · `CDP` | 构建带鉴权/队列/前端交互的 **AI Agent 全栈 Web 服务** |
+| **工程与测试** | `Git` · `GitHub Actions` · `unittest` · `ffmpeg` · `Obsidian` | `FastAPI` 后端 · `SQLite / PostgreSQL` · `Docker` 部署 |
+| **开源协作** | 独立发布 `memloom`（文档 / Changelog / CI / Release） | 向社区活跃 `Python` / `Agent` / `Obsidian` 仓库贡献真实 PR |
+
+---
+
+<p align="center">
+  <sub>Open to <b>AI Application / Python / Full-Stack Engineering</b> internships · <a href="https://krlito7.github.io/resume/">查看完整简历 →</a></sub>
+</p>
