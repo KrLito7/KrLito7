@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://krlito7.github.io/resume/"><b>个人简历 / Resume</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/KrLito7/memloom"><b>memloom (v0.1.4)</b></a>
+  <a href="https://github.com/KrLito7/memloom"><b>memloom (v0.2.0)</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/KrLito7/phantom-jam"><b>phantom-jam (v1.0.0)</b></a>
   &nbsp;·&nbsp;
@@ -38,12 +38,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/KrLito7/memloom">memloom（织忆）</a> · <code>v0.1.4</code></h4>
-      <p><b>把本地 AI 编程会话档案织成可导航的 Obsidian 记忆库。</b></p>
+      <h4><a href="https://github.com/KrLito7/memloom">memloom（织忆）</a> · <code>v0.2.0</code></h4>
+      <p><b>把本地 AI 编程会话档案织成可导航的 Obsidian 记忆库与本地 Web 检索台。</b></p>
       <ul>
-        <li>支持 <code>DSH</code> / <code>Claude Code</code> / <code>Codex (beta)</code> / <code>Google Antigravity</code> 四类会话解析，按工作目录与共享文件并查集自动聚类项目。</li>
-        <li><b>零第三方运行时依赖</b>（纯 Python 3.9+ 标准库）· <b>无需 LLM</b> 的确定性规则抽取，二次构建增量命中、逐字节幂等。</li>
-        <li><b>79 项单元测试</b>（<code>unittest</code>）+ 7 道发布前自检闸门 + GitHub Actions 多系统/多版本 CI。</li>
+        <li>支持 <code>DSH</code> / <code>Claude Code</code> / <code>Codex</code> / <code>Google Antigravity</code> 四类会话解析，按工作目录与共享文件并查集自动聚类项目。</li>
+        <li><b>零第三方运行时依赖</b>（纯 Python 3.9+ 标准库）· 内置 <code>memloom serve</code> 本地只读 Web 检索台（全文搜索、活跃趋势图与双链跳转）及可选 <code>--enrich</code> 摘要增强。</li>
+        <li><b>89 项单元测试</b>（<code>unittest</code>）+ 7 道发布前自检闸门 + GitHub Actions 多系统/多版本 CI。</li>
       </ul>
     </td>
     <td width="50%" valign="top">
