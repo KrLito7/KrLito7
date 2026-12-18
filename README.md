@@ -16,6 +16,8 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/KrLito7/memloom"><b>memloom (v0.2.0)</b></a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/KrLito7/trendlens"><b>trendlens (AI Radar)</b></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/KrLito7/phantom-jam"><b>phantom-jam (v1.0.0)</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/KrLito7/resume"><b>resume-site</b></a>
@@ -27,8 +29,8 @@
 
 ### 关于我 / About
 
-- **在读背景**：宁波大学 2026 级本科生（主修化学），专注 **AI 应用开发、Python 工具链与 Web 全栈工程**，走工程作品驱动的实习与就业路线。
-- **在做什么**：围绕每天真实遇到的效率与表达需求做可复用工程——把多来源 AI 编程会话织成可检索知识图谱，搭建交互式物理仿真与代码驱动音视频渲染管线，并持续补全自动化测试与发布门禁。
+- **在读背景**：宁波大学 2026 级本科生（主修化学），专注 **AI 应用开发、Python 工具链与全栈工程**，走工程作品驱动的实习与就业路线。
+- **在做什么**：围绕每天真实遇到的效率与表达需求做可复用工程——把多来源 AI 编程会话织成可检索知识图谱（`memloom`），搭建带实时 SSE 推送的 GitHub Trending AI 架构雷达（`trendlens`），以及交互式物理仿真与代码驱动音视频渲染管线。
 - **工程原则**：**可复现大于玄学** —— 能用纯标准库和确定性规则跑通的，不强行上重型依赖；上线前先过测试、实跑与边界检查，不把未验证的结论写进文档。
 
 ---
@@ -56,9 +58,22 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/KrLito7/trendlens">trendlens</a> · <code>FastAPI + SSE</code></h4>
+      <p><b>GitHub Trending AI 架构雷达与项目精读全栈工作台。</b></p>
+      <ul>
+        <li><b>FastAPI + Pydantic v2 + SQLite（WAL）</b>：支持榜单抓取分类、任意 <code>owner/repo</code> 异步拆解，及按用户隔离（<code>PBKDF2</code> + <code>HMAC</code>）的精读收藏与 Markdown 笔记库。</li>
+        <li><b>SSE 实时推送 + 双模引擎</b>：后台线程通过 <code>EventSource</code> 实时推送进度，支持 OpenAI 兼容网关四维架构分析与规则引擎兜底。</li>
+        <li><b>零 CDN 双主题 SPA 与验收</b>：支持深浅切换与移动端响应式，<b>14 项 pytest 测试</b>全绿 + 无头 Edge 全链路验收 + <code>Dockerfile / Compose / CI</code> 模板。</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/KrLito7/resume">resume-site</a> · <a href="https://krlito7.github.io/resume/">Live Site</a></h4>
-      <p><b>零构建、数据驱动的个人简历站点与 A4 打印排版方案：</b>纯原生 HTML / CSS / JS（自适应深浅双主题与断点排版），通过无头 Chromium（<code>CDP</code>）自动截图、校验视口溢出并导出验证 3 页 A4 PDF。</p>
+      <p><b>零构建、数据驱动的个人简历站点与 A4 打印排版方案：</b></p>
+      <ul>
+        <li>纯原生 HTML / CSS / JS（自适应深浅双主题、流式板块配置与移动端响应式断点）。</li>
+        <li>通过无头 Chromium（<code>CDP</code>）自动截图、校验视口零溢出并导出验证 3 页 A4 PDF。</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -78,9 +93,9 @@
 | 维度 | 当前主力与在用工具 | 下一步进阶（2027 实习冲刺） |
 |---|---|---|
 | **编程语言** | `Python` · `C` · `JavaScript / Node.js` · `HTML / CSS` · `PowerShell` | 深化 Python 工程与算法（`C` / `Python` 刷题） |
-| **AI 与自动化** | 多 Agent 工具链（`Claude Code` / `Codex` / `Antigravity` / `DSH`）· `MCP` · `CDP` | 构建带鉴权/队列/前端交互的 **AI Agent 全栈 Web 服务** |
-| **工程与测试** | `Git` · `GitHub Actions` · `unittest` · `playwright-core` · `ffmpeg` · `Obsidian` | `FastAPI` 后端 · `SQLite / PostgreSQL` · `Docker` 部署 |
-| **开源协作** | 独立发布 `memloom` / `phantom-jam`（文档 / Changelog / CI / Pages） | 向社区活跃 `Python` / `Agent` / `Obsidian` 仓库贡献真实 PR |
+| **AI 与自动化** | 多 Agent 工具链（`Claude Code` / `Codex` / `Antigravity` / `DSH`）· `MCP` · `CDP` · `SSE` | 接入真实工作流的多仓库 Agent / RAG 服务化与线上部署 |
+| **工程与测试** | `FastAPI` · `SQLite` · `GitHub Actions` · `pytest / unittest` · `Playwright` · `ffmpeg` | Docker 容器镜像构建联调 · `PostgreSQL` · 生产可观测性 |
+| **开源协作** | 独立发布 `memloom` / `trendlens` / `phantom-jam`（CI / 文档 / 实跑验收） | 向社区活跃 `Python` / `Agent` / `Obsidian` 仓库贡献真实 PR |
 
 ---
 

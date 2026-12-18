@@ -88,9 +88,9 @@
         <text x="20" y="114" fill="#64748b">focus</text>
         <text x="96" y="114" fill="#1f6feb">AI Agents · CLI · Web Full-Stack</text>
         <text x="20" y="140" fill="#64748b">flagship</text>
-        <text x="96" y="140" fill="#33414f">KrLito7/memloom (v0.2.0)</text>
+        <text x="96" y="140" fill="#33414f">memloom v0.2 · trendlens</text>
         <text x="20" y="166" fill="#64748b">checks</text>
-        <text x="96" y="166" fill="#0b7a5c">89 tests passed · 0 runtime deps</text>
+        <text x="96" y="166" fill="#0b7a5c">103 tests passed · CLI &amp; FastAPI</text>
       </g>
     </g>
   </g>
