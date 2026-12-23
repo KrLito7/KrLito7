@@ -64,7 +64,7 @@
       <ul>
         <li><b>FastAPI + Pydantic v2 + SQLite（WAL）</b>：支持榜单抓取分类、任意 <code>owner/repo</code> 异步拆解，及按用户隔离（<code>PBKDF2</code> + <code>HMAC</code>）的精读收藏与 Markdown 笔记库。</li>
         <li><b>SSE 实时推送 + 双模引擎</b>：后台线程通过 <code>EventSource</code> 实时推送进度，支持 OpenAI 兼容网关四维架构分析与规则引擎兜底。</li>
-        <li><b>公网全栈上线与工程验收</b>：基于 <code>Dockerfile</code> 部署至 <b>Render</b>（实测实时抓榜 16 仓），并上线 <b>GitHub Pages / <a href="https://huggingface.co/spaces/Kirito0918/trendlens">HF Space</a></b> 零冷启动版；<b>14 项 pytest</b> 全绿 + 无头 Edge 5 视口验收。</li>
+        <li><b>公网全栈上线与工程验收</b>：基于 <code>Dockerfile</code> 部署至 <b>Render</b>（实测实时抓榜 16 仓），并上线 <b>GitHub Pages / <a href="https://huggingface.co/spaces/Kirito0918/trendlens">HF Space</a></b> 零冷启动版；<b>29 项 pytest</b> 全绿（14 项集成 + 15 项四维离线评测）+ 无头 Edge 5 视口验收。</li>
       </ul>
     </td>
     <td width="50%" valign="top">
